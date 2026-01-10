@@ -9,12 +9,13 @@ Welcome to my centralized hub for Azure cloud infrastructure, automation, and go
 - Comprehensive labs covering **Networking** (VNETs/Peering), **High Availability** (Availability Sets/Load Balancers), and **Private Access** (Private Endpoints).
 - Demonstrates deep competency in managing the core pillars of the Azure ecosystem for enterprise workloads.
 
-### 2. [HelpHub Community Exchange](https://github.com/JennyCloud/HelpHub-Community-Exchange)
+### 2. [HelpHub: Full-Stack Application Lifecycle & CI/CD](https://github.com/JennyCloud/helphub-app)
 **Focus:** End-to-End Automation & CI/CD
-- A full-stack deployment project utilizing **Bicep** for Infrastructure as Code and **GitHub Actions** for deployment pipelines.
-- Implements modern security best practices, including **OIDC (OpenID Connect)** for secure, passwordless authentication between GitHub and Azure.
+**Ops Focus:** *Application Deployment & Secure Automation*
+- A .NET cloud service deployed via **Bicep (IaC)** and **GitHub Actions** using **OIDC** for secure, passwordless authentication to Azure.
+- Demonstrates a complete understanding of the .NET application lifecycle and modern DevSecOps practices—ensuring that product updates are deployed safely and consistently.
 
 ### 3. [Microsoft Azure/Bicep Open-Source Contributions](https://github.com/Azure/bicep)
 **Focus:** Community Leadership & Technical Accuracy
 - Active contributor to the official **Microsoft Bicep** repository.
-- Successfully submitted and merged multiple Pull Requests (PRs) focused on improving technical documentation and code samples to enhance the global user experience.
+- Successfully submitted and merged multiple Pull Requests (PRs) focused on improving technical documentation to enhance the global user experience.

@@ -9,9 +9,8 @@ Welcome to my centralized hub for Azure cloud infrastructure, automation, and go
 - Comprehensive labs covering **Networking** (VNETs/Peering), **High Availability** (Availability Sets/Load Balancers), and **Private Access** (Private Endpoints).
 - Demonstrates deep competency in managing the core pillars of the Azure ecosystem for enterprise workloads.
 
-### 2. [HelpHub: Full-Stack Application Lifecycle & CI/CD](https://github.com/JennyCloud/helphub-app)
+### 2. [HelpHub: Full-Stack Application Lifecycle & CI/CD](https://github.com/JennyCloud/Azure-Zero-to-Hero/tree/main/Azure-RealWorld-Labs/Lab05-HelpHub-Community-Exchange)
 **Focus:** End-to-End Automation & CI/CD
-**Ops Focus:** *Application Deployment & Secure Automation*
 - A .NET cloud service deployed via **Bicep (IaC)** and **GitHub Actions** using **OIDC** for secure, passwordless authentication to Azure.
 - Demonstrates a complete understanding of the .NET application lifecycle and modern DevSecOps practices—ensuring that product updates are deployed safely and consistently.
 
